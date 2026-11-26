@@ -10,10 +10,25 @@ permalink: /publications/
 
 ## 2026
 
+**A Max-Flow Min-Cut Theorem for Quantum Graphs**  
+<u>Gian Luca Spitzer</u>, Ion Nechita  
+*Preprint (2026).*  
+[[arXiv]](https://arxiv.org/abs/2611.15508)
+
 **Quantum Advantage with Sign-Free Proofs: An Oracle Separation between StoqMA <span style="white-space: nowrap">and MA</span>**  
 <u>Yassine Hamoudi</u>, <u>Yvan Le Borgne</u>, <u>Shrinidhi Teganahally Sridhara</u>  
 *Preprint (2026).*  
 [[arXiv]](https://arxiv.org/abs/2611.08180)
+
+**Preparation of a Laughlin-like Fractional Chern Insulator on a Superconducting Quantum Processor**  
+Kamil Dutkiewicz, <u>Bárbara Andrade</u>, Geza Giedke, Tobias Grass  
+*Preprint (2026).*  
+[[arXiv]](https://arxiv.org/abs/2610.41017)
+
+**Hamiltonian Eigenvalue Transformation by Tridiagonal Gadgets**  
+Arthur Braida, <u>Joseph Cunningham</u>, Jérémie Roland  
+*Preprint (2026).*  
+[[arXiv]](https://arxiv.org/abs/2610.03295)
 
 **Tight Communication Bounds for Distributed Algorithms in the Quantum Routing Model**  
 <u>Fabien Dufoulon</u>, Frédéric Magniez, Gopal Pandurangan  
@@ -40,6 +55,11 @@ permalink: /publications/
 *Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (SOFSEM 2027).*  
 [[arXiv]](https://arxiv.org/abs/2606.07110)
 
+**A 0.651-Approximation to Quantum Max Cut via Rydberg Atoms**  
+<u>Tomás Crosta</u>, Matthieu Saubanère, Felix Huber  
+*Preprint (2026).*  
+[[arXiv]](https://arxiv.org/abs/2606.27224)
+
 **Alternative Adiabatic Quantum Dynamics with Algorithmic Applications**  
 <u>Joseph Cunningham</u>, Jérémie Roland  
 *Preprint (2026).*  
@@ -62,7 +82,7 @@ permalink: /publications/
 *Preprint (2025).*  
 [[arXiv]](https://arxiv.org/abs/2508.08852)
 
-**Homomorphism Indistinguishability Relations induced by Quantum Groups**  
+**Homomorphism Indistinguishability Relations Induced by Quantum Groups**  
 Tim Seppelt, <u>Gian Luca Spitzer</u>  
 *Preprint (2025).*  
 [[arXiv]](https://arxiv.org/abs/2505.07922)
@@ -81,11 +101,6 @@ Jose Blanchet, <u>Yassine Hamoudi</u>, Mario Szegedy, Guanyang Wang
 <u>Yvan Le Borgne</u>, <u>Shrinidhi Teganahally Sridhara</u>  
 *Preprint (2025).*  
 [[HAL]](https://hal.science/hal-04685710)
-
-<!-- **Faster Algorithms for Graph Monopolarity**  
-Geevarghese Philip, <u>Shrinidhi Teganahally Sridhara</u>  
-*Proceedings of the 51st International Workshop on Graph-Theoretic Concepts in Computer Science (WG 2025).*  
-[[arXiv]](https://arxiv.org/abs/2410.06337) [[Conference]](https://dl.acm.org/doi/10.1007/978-3-032-11835-6_30) -->
 
 ## 2024 
 
