@@ -15,9 +15,17 @@ Organisers: [Javier Aizpurua](https://cfm.ehu.es/nanophotonics/), [Matthieu Saub
 
 {::nomarkdown}
 <div class="picture-container">
-  <img src="{{ site.url }}{{ site.baseurl }}/images/picture/lucy.jpg">
-  <img src="{{ site.url }}{{ site.baseurl }}/images/picture/system_two.jpg">
-  <small style="grid-column: 1; font-size: 0.75em;">Lucy is a Quandela-built machine, owned by EuroHPC and hosted at CEA's TGCC. Credit: CEA-CADAM.</small>
+  <img src="{{ site.url }}{{ site.baseurl }}/images/picture/lucy.jpg"
+       style="justify-self: end; margin: 0;">
+  <img src="{{ site.url }}{{ site.baseurl }}/images/picture/system_two.jpg"
+       style="max-height: 290px; width: auto; justify-self: start; margin: 0;">
+  <small style="grid-column: 1; font-size: 0.75em; align-self: start;">
+    Lucy is a Quandela-built machine, owned by EuroHPC and hosted at CEA's TGCC near Paris. Credit: CEA-CADAM.
+  </small>
+  <small style="grid-column: 2; font-size: 0.75em; align-self: start;">
+    IBM Quantum System Two installed at the Ikerbasque building in Donostia,
+    with a Heron r2 processor featuring 156 superconducting qubits.
+  </small>
   <!-- <img src="{{ site.url }}{{ site.baseurl }}/images/picture/bordeaux2.jpg"> -->
 </div> 
 {:/nomarkdown}
