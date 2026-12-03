@@ -26,6 +26,20 @@
   end_date: ...
   number_fields: 0
 
+- name: Atharva Patil
+  photo: empty.png
+  type: "phdstudent"
+  info: PhD student
+  affiliation: Université de Bordeaux
+  level: PhD
+  funding: QuantEdu
+  website: 
+  email: 
+  supervisor: Adrian Tanasa
+  start_date: 2026-11-15
+  end_date: ...
+  number_fields: 0
+
 - name: Gian Luca Spitzer
   photo: spitzer.jpg
   type: "phdstudent"
