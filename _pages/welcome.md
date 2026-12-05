@@ -21,7 +21,7 @@ You can find information about the group on our website: [https://quantique.labr
 
 - **Discussion channels.** We have a WhatsApp group and a Slack channel. Ask a permanent member of the group to add you.
 
-- **Shared calendars.** You can add our [seminar calendar](https://webmel.u-bordeaux.fr/home/bf-labri.ca@u-bordeaux.fr/gt.info-quantique.ics) and [visitor calendar](https://webmel.u-bordeaux.fr/home/yassine.hamoudi@u-bordeaux.fr/Visiteurs%20ICQ.ics) to Zimbra, Google Calendar, etc. (copy the link addresses and subscribe by URL to receive automatic updates, downloading and importing the .ics files creates a one-time copy that will not update automatically)
+- **Shared calendars.** You can add our [seminar calendar](https://webmel.u-bordeaux.fr/home/bf-labri.ca@u-bordeaux.fr/gt.info-quantique.ics) and [visitor calendar](https://webmel.u-bordeaux.fr/home/yassine.hamoudi@u-bordeaux.fr/Visiteurs%20ICQ.ics) to Zimbra, Google Calendar, etc. (copy the link addresses and subscribe by URL to receive automatic updates; downloading and importing the `.ics` files creates a one-time copy that will not update automatically).
 
 - **Git repositories.** The group maintains a private Git repository containing internal documents. Access is restricted to permanent members. The "Maison du Quantique" project has its own Git repository and shared calendar. Ask Yassine Hamoudi for access.
 
