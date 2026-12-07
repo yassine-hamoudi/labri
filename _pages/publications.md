@@ -10,6 +10,11 @@ permalink: /publications/
 
 ## 2026
 
+**Quantum Homomorphisms from Perfect Correlations, and Other Games on Quantum Graphs**  
+<u>Gian Luca Spitzer</u>  
+*Preprint (2026).*  
+[[arXiv]](https://arxiv.org/abs/2612.02157)
+
 **A Max-Flow Min-Cut Theorem for Quantum Graphs**  
 <u>Gian Luca Spitzer</u>, Ion Nechita  
 *Preprint (2026).*  
