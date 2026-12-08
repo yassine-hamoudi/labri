@@ -10,6 +10,11 @@ permalink: /publications/
 
 ## 2026
 
+**An O(g<sup>−2</sup> log(g<sup>−1</sup>)) Bound on the Time Complexity of Adiabatic Ground-State Tracking**  
+<u>Joseph Cunningham</u>  
+*Preprint (2026).*  
+[[arXiv]](https://arxiv.org/abs/2612.04827)
+
 **Quantum Homomorphisms from Perfect Correlations, and Other Games on Quantum Graphs**  
 <u>Gian Luca Spitzer</u>  
 *Preprint (2026).*  
@@ -32,7 +37,7 @@ Kamil Dutkiewicz, <u>Bárbara Andrade</u>, Geza Giedke, Tobias Grass
 
 **Hamiltonian Eigenvalue Transformation by Tridiagonal Gadgets**  
 Arthur Braida, <u>Joseph Cunningham</u>, Jérémie Roland  
-*Preprint (2026).*  
+*Contributed talk at the 5th International Network on Quantum Annealing Conference (INQA 2026).*  
 [[arXiv]](https://arxiv.org/abs/2610.03295)
 
 **Tight Communication Bounds for Distributed Algorithms in the Quantum Routing Model**  
