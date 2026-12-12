@@ -21,9 +21,9 @@ permalink: /members/
 {% assign typeMember = 'postdoc' %}
 {% include print_postdoc.md %}
 
-## Research Engineers 
+<!-- ## Research Engineers 
 {% assign typeMember = 'engineer' %}
-{% include print_engineer.md %}
+{% include print_engineer.md %} -->
 
 ## PhD Students
 {% assign typeMember = 'phdstudent' %}
@@ -104,10 +104,10 @@ permalink: /members/
 </div>
 
 <div class="col-sm-3 clearfix">
-<h4>Faculty</h4>
+<h4>Scientific Staff</h4>
 {% for member in site.data.former_members %}
-{% if member.type == "faculty" %}
-  {{ member.name }}
+{% if member.type == "staff" %}
+  {{ member.name }}, {{ member.start_date | date:"%B %Y" }} - {{ member.end_date | date:"%B %Y" }}
 {% endif %}
 {% endfor %}
 </div>

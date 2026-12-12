@@ -59,8 +59,20 @@
   end_date: 2025-05-31
   number_fields: 0
   
-- name: Felix Huber
-  type: "faculty"
+# - name: Karim El Houdaigui (Research engineer)
+#   photo: elhoudaigui.png
+#   type: "staff"
+#   affiliation: Université de Bordeaux
+#   funding: Maison du quantique
+#   website: https://www.linkedin.com/in/karim-el-houdaigui-54aa471bb
+#   email: karim.el-houdaigui@labri.fr
+#   email2: elhoudaiguikarim91@gmail.com
+#   supervisor: Yassine Hamoudi, Pierre Ramet
+#   start_date: 2026-04-01
+#   end_date: 2026-12-31
+
+- name: Felix Huber (Junior professor)
+  type: "staff"
   level: Professeur junior
   website: https://huberfe.github.io/
   email: felix.huber@labri.fr
@@ -149,11 +161,11 @@
   end_date: 2023-06-15
   number_fields: 0
 
-- name: Stéphane Dartois
-  type: "postdoc"
-  info:
-  email:
-  supervisor: Cyril Gavoille
-  start_date: 2020-07-01
-  end_date: 2021-07-31
-  number_fields: 0
+# - name: Stéphane Dartois
+#   type: "postdoc"
+#   info:
+#   email:
+#   supervisor: Cyril Gavoille
+#   start_date: 2020-07-01
+#   end_date: 2021-07-31
+#   number_fields: 0

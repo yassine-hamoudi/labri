@@ -8,6 +8,17 @@ permalink: /publications/
 # Publications
 <br>
 
+## Outreach
+
+**« Il est essentiel d’accélérer la transition vers le post-quantique » : informatique, cybersécurité et IA... un chercheur bordelais décrypte les enjeux**  
+*Sud Ouest (december 2026).* [[Link]](https://www.sudouest.fr/sciences-et-technologie/il-est-essentiel-d-accelerer-la-transition-vers-le-post-quantique-informatique-cybersecurite-et-ia-un-chercheur-bordelais-decrypte-les-enjeux-31788893.php)
+
+**Les matrices aléatoires : des maths au service de la physique quantique et de l'étude des écosystèmes**  
+*CNRS Sciences informatiques (october 2026).* [[Link]](https://www.iledefrance-gif.cnrs.fr/fr/cnrsinfo/les-matrices-aleatoires-des-maths-au-service-de-la-physique-quantique-et-de-letude-des)
+
+**Calcul quantique : algorithmes, défi de la correction d’erreur, réseaux d’information quantique**  
+*CNRS Sciences informatiques (october 2025).* [[Link]](https://youtu.be/DbDTOTOYT44?si=RfTbwsXHjSA6HvJy)
+
 ## 2026
 
 **An O(g<sup>−2</sup> log(g<sup>−1</sup>)) Bound on the Time Complexity of Adiabatic Ground-State Tracking**  
