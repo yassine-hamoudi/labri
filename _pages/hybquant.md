@@ -22,7 +22,8 @@ Elle entretient des partenariats privilégiés avec des entreprises néo-aquitai
 
 1. *Algorithmes quantiques pour prévenir les collisions avec des débris spatiaux* (LaBRI - Thales Alenia Space) [Informations]({{ site.url }}{{ site.baseurl }}/files/stages/2027/stage_collision_2027.pdf)
 2. *Benchmarking et développement de techniques de mitigation d’erreur pour les processeurs quantiques analogiques* (LaBRI) [Informations]({{ site.url }}{{ site.baseurl }}/files/stages/2027/stage_mitigation_2027.pdf)
-3. *Efficient Pauli String Decomposition of Random Matrices for Quantum Algorithms* (LaBRI - Thales Alenia Space) [Informations]({{ site.url }}{{ site.baseurl }}/files/stages/2027/stage_pauli_2027.pdf)
+3. *Efficient Pauli string decomposition of random matrices for quantum algorithms* (LaBRI - Thales Alenia Space) [Informations]({{ site.url }}{{ site.baseurl }}/files/stages/2027/stage_pauli_2027.pdf)
+4. *Quantum simulations of quantum gravity models* (LaBRI - Pasqal) [Informations]({{ site.url }}{{ site.baseurl }}/files/stages/2027/stage_gravity_2027.pdf)
 
 <p style="text-align:center; font-size:30px; font-weight:bold;">Offres d'emplois</p>
 
@@ -45,7 +46,7 @@ Elle entretient des partenariats privilégiés avec des entreprises néo-aquitai
 - **Coordinateur du projet :** Yassine Hamoudi ([yassine.hamoudi@labri.fr](mailto:yassine.hamoudi@labri.fr))
 - **Coordinateur adjoint :** Adrian Tanasa ([adrian.tanasa@labri.fr](mailto:adrian.tanasa@labri.fr))
 - **Coordinatrice initiative régionale - Naquidis :** Audrey Durand ([audrey.durand@institutoptique.fr](mailto:audrey.durand@institutoptique.fr))
-- **Ingénieur de recherche :** Karim El Houdaigui ([karim.el-houdaigui@labri.fr](mailto:karim.el-houdaigui@labri.fr))
+<!-- - **Ingénieur de recherche :** Karim El Houdaigui ([karim.el-houdaigui@labri.fr](mailto:karim.el-houdaigui@labri.fr)) -->
 
 <p style="text-align:center; font-size:30px; font-weight:bold;">Partenaires</p>
 
