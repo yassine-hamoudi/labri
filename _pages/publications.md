@@ -21,6 +21,11 @@ permalink: /publications/
 
 ## 2026
 
+**Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning**  
+<u>Yassine Hamoudi</u>, Frédéric Magniez, Thomas Vidick, Pei Wu  
+*Preprint (2026).*  
+[[arXiv]](http://arxiv.org/abs/2612.45339)
+
 **An O(g<sup>−2</sup> log(g<sup>−1</sup>)) Bound on the Time Complexity of Adiabatic Ground-State Tracking**  
 <u>Joseph Cunningham</u>  
 *Preprint (2026).*  

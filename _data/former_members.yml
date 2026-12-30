@@ -59,17 +59,17 @@
   end_date: 2025-05-31
   number_fields: 0
   
-# - name: Karim El Houdaigui (Research engineer)
-#   photo: elhoudaigui.png
-#   type: "staff"
-#   affiliation: Université de Bordeaux
-#   funding: Maison du quantique
-#   website: https://www.linkedin.com/in/karim-el-houdaigui-54aa471bb
-#   email: karim.el-houdaigui@labri.fr
-#   email2: elhoudaiguikarim91@gmail.com
-#   supervisor: Yassine Hamoudi, Pierre Ramet
-#   start_date: 2026-04-01
-#   end_date: 2026-12-31
+- name: Karim El Houdaigui (Research engineer)
+  photo: elhoudaigui.png
+  type: "staff"
+  affiliation: Université de Bordeaux
+  funding: Maison du quantique
+  website: https://www.linkedin.com/in/karim-el-houdaigui-54aa471bb
+  email: karim.el-houdaigui@labri.fr
+  email2: elhoudaiguikarim91@gmail.com
+  supervisor: Yassine Hamoudi, Pierre Ramet
+  start_date: 2026-04-01
+  end_date: 2026-12-31
 
 - name: Felix Huber (Junior professor)
   type: "staff"
